@@ -1,16 +1,23 @@
-## Hi there 👋
+## Hey, I'm Jiri 👋
 
-<!--
-**jiridiblik/jiridiblik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Developer turned founder — building products I'd want to use myself. Based in Prague.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔨 What I'm into
+
+- **Shipping fast:** going from idea to product in days, not months
+- **AI-assisted building:** using AI as a force multiplier across the entire stack
+- **Mobile & web apps:** clean UX, real users, real problems
+
+---
+
+### 🧰 Stack
+
+TypeScript · React · React Native · Capacitor · Supabase · Tailwind
+
+---
+
+### 📬 Find me
+
+[jiridiblik.com](https://jiridiblik.com)
