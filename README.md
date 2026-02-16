@@ -1,23 +1,25 @@
 ## Hey, I'm Jiri 👋
 
-Developer turned founder — building products I'd want to use myself. Based in Prague.
+Not a developer by trade — a founder who's been obsessed with building digital products since I was a kid. Forbes 30 Under 30.
+
+These days I ship fast and break things on purpose. Building a portfolio of consumer apps, SaaS products, and software businesses — mostly with AI agents doing the heavy lifting.
 
 ---
 
-### 🔨 What I'm into
+### ⚡ What I believe in
 
-- **Shipping fast:** going from idea to product in days, not months
-- **AI-assisted building:** using AI as a force multiplier across the entire stack
-- **Mobile & web apps:** clean UX, real users, real problems
-
----
-
-### 🧰 Stack
-
-TypeScript · React · React Native · Capacitor · Supabase · Tailwind
+- **Speed over perfection** — ship it, learn, iterate
+- **AI as a co-founder** — agents write code, I make decisions
+- **Products > projects** — everything I build has real users
 
 ---
 
-### 📬 Find me
+### 🧰 Current toolkit
 
-[jiridiblik.com](https://jiridiblik.com)
+TypeScript · React · Capacitor · Supabase · Tailwind · Claude · Cursor
+
+---
+
+### 📬 More about me
+
+→ [jiridiblik.com](https://jiridiblik.com)
